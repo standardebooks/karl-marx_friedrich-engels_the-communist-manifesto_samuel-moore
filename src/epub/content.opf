@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0 rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
+<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/karl-marx_friedrich-engels/the-communist-manifesto/samuel-moore</dc:identifier>
 		<dc:date>2017-10-19T01:55:17Z</dc:date>
@@ -39,12 +39,12 @@
 		<meta property="schema:genre">Philosophy</meta>
 		<meta id="collection-1" property="belongs-to-collection">Encyclopædia Britannica’s Great Books of the Western World</meta>
 		<meta property="collection-type" refines="#collection-1">set</meta>
-		<dc:description id="description">Karl Marx and Friedrich Engels’ classic analysis of modern industrial society and call for Working Class revolution.</dc:description>
-		<meta id="long-description" property="se:long-description" refines="#description">
+		<dc:abstract>Karl Marx and Friedrich Engels’ classic analysis of modern industrial society and call for Working Class revolution.</dc:abstract>
+		<dc:description>
 			&lt;p&gt;Perhaps the most influential and widely read political work of the 19th century, &lt;a href="https://standardebooks.org/ebooks/karl-marx_friedrich-engels"&gt;Karl Marx and Friedrich Engels’&lt;/a&gt; &lt;i&gt;The Manifesto of the Communist Party&lt;/i&gt; succinctly lays out the political theory and history of class struggle.&lt;/p&gt;
 			&lt;p&gt;Following a short introduction, the &lt;i&gt;Manifesto&lt;/i&gt; develops over four short chapters, discussing the historical background of class struggle, the relationship of Communists with other socialist and working class movements, a critical review of other contemporary socialist literature and thinking, and finally a brief summary of the Communist position related to the contemporary political situations in various European countries, concluding with the rousing call-to-arms, “Workingmen of all countries unite!”&lt;/p&gt;
 			&lt;p&gt;This edition, translated by Samuel Moore, includes Engels’ own Preface and footnote annotations written for the English edition of 1888.&lt;/p&gt;
-		</meta>
+		</dc:description>
 		<dc:language>en-GB</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/31193</dc:source>
 		<dc:source>https://archive.org/details/manifestoofcommu00marxrich</dc:source>

@@ -39,7 +39,7 @@
 		<meta property="schema:genre">Philosophy</meta>
 		<meta id="collection-1" property="belongs-to-collection">Encyclopædia Britannica’s Great Books of the Western World</meta>
 		<meta property="collection-type" refines="#collection-1">set</meta>
-		<dc:abstract>Karl Marx and Friedrich Engels’ classic analysis of modern industrial society and call for Working Class revolution.</dc:abstract>
+		<meta property="schema:abstract">Karl Marx and Friedrich Engels’ classic analysis of modern industrial society and call for Working Class revolution.</meta>
 		<dc:description>
 			&lt;p&gt;Perhaps the most influential and widely read political work of the 19th century, &lt;a href="https://standardebooks.org/ebooks/karl-marx_friedrich-engels"&gt;Karl Marx and Friedrich Engels’&lt;/a&gt; &lt;i&gt;The Manifesto of the Communist Party&lt;/i&gt; succinctly lays out the political theory and history of class struggle.&lt;/p&gt;
 			&lt;p&gt;Following a short introduction, the &lt;i&gt;Manifesto&lt;/i&gt; develops over four short chapters, discussing the historical background of class struggle, the relationship of Communists with other socialist and working class movements, a critical review of other contemporary socialist literature and thinking, and finally a brief summary of the Communist position related to the contemporary political situations in various European countries, concluding with the rousing call-to-arms, “Workingmen of all countries unite!”&lt;/p&gt;
